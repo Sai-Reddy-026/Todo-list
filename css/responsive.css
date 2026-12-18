@@ -1,0 +1,44 @@
+@media (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .todo-app {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .task-input-section {
+        flex-direction: column;
+    }
+
+    .task-summary {
+        gap: 8px;
+    }
+
+    .summary-card {
+        padding: 12px 5px;
+    }
+
+    .summary-card h3 {
+        font-size: 20px;
+    }
+
+    .summary-card p {
+        font-size: 12px;
+    }
+
+    .task-controls {
+        flex-direction: column;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+}
